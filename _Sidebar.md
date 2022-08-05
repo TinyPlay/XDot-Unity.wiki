@@ -1,5 +1,6 @@
 ## General Topics:
-
+- [Home](https://github.com/TinyPlay/XDot-Unity/wiki)
+- [Installation](https://github.com/TinyPlay/XDot-Unity/wiki/Installation)
 
 ## Development Info
 This framework is under MIT license. Developed by Ilya Rastorguev specially for <a href="https://pixinc.club/" target="_blank">Pixel Incubator</a>.
